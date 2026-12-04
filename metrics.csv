@@ -1,0 +1,5 @@
+Model,Interpretability,Accuracy,Precision_macro,Recall_macro,F1_macro,F1_Low,F1_Medium,F1_High,LogLoss,CV_F1_mean,CV_F1_std,CV_Acc_mean,Mean_confidence
+Logistic Regression,High (coefficients),0.9046,0.7893,0.9164,0.841,0.9462,0.7782,0.7986,0.2221,0.8396,0.0051,0.9058,0.9288
+Decision Tree (depth 4),Very high (readable rules),1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.9998,0.0003,0.9999,1.0
+Random Forest,Medium,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0034,0.9993,0.0006,0.9998,0.9967
+Gradient Boosting,Medium-low,0.9988,0.9984,0.9964,0.9974,0.9994,0.997,0.9959,0.0047,0.9968,0.0006,0.9984,0.9997

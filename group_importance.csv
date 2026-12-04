@@ -1,0 +1,6 @@
+Group,F1_drop
+"Production output (speed, error rate)",0.66592
+"Sensors (temperature, vibration, power, maintenance)",0.00011
+Quality (defect rate),4e-05
+"Network (latency, packet loss)",1e-05
+Operation mode,0.0

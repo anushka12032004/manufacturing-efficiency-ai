@@ -1,0 +1,11 @@
+Feature,F1_drop
+Error_Rate_%,0.58564
+Production_Speed_units_per_hr,0.41841
+Temperature_C,0.0001
+Network_Latency_ms,8e-05
+Packet_Loss_%,7e-05
+Vibration_Hz,4e-05
+Predictive_Maintenance_Score,3e-05
+Operation_Mode,-1e-05
+Power_Consumption_kW,-7e-05
+Quality_Control_Defect_Rate_%,-8e-05
